@@ -1,18 +1,18 @@
 {
-  "version": "1.0.14",
-  "versionCode": 114,
+  "version": "1.0.15",
+  "versionCode": 115,
   "date": "2026-12-02",
-  "apk": "https://raw.githubusercontent.com/ROBIN-SENPAI/tarjuman-releases/main/Tarjuman-1.0.14-android.apk",
-  "apkName": "Tarjuman-1.0.14-android.apk",
-  "sha256": "2729d4a6ec0d217687db2903e8333be1a9abc682c756fac89c4f51723b6e1633",
+  "apk": "https://raw.githubusercontent.com/ROBIN-SENPAI/tarjuman-releases/main/Tarjuman-1.0.15-android.apk",
+  "apkName": "Tarjuman-1.0.15-android.apk",
+  "sha256": "68ded869ca25d468709d17e3bb7c6f3b077ce22e61c22bd2ba956a282901cb71",
   "sizeMB": 32.4,
   "minAndroid": "7.0",
   "notes": {
     "ar": [
-      "صوت الترجمة أنعم: مخزن مرن يمنع التقطيع حين يصل الصوت متقطعاً"
+      "كوبون التفعيل: أدخل كوبوناً لإضافة دقائق إلى حسابك (من صفحة حسابك أو عند انتهاء الدقائق)"
     ],
     "en": [
-      "Smoother translated voice: an adaptive buffer prevents stutter when the audio arrives unevenly"
+      "Activation coupon: enter a coupon to add minutes to your account (from your account page or when your minutes run out)"
     ]
   }
 }

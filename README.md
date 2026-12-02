@@ -4,11 +4,11 @@ Signed Android builds of **Tarjuman (تُرجُمَان)**, a native Android liv
 
 ## Download
 
-**Version 1.0.14** · 2026-12-02 · 32.4 MB
+**Version 1.0.15** · 2026-12-02 · 32.4 MB
 
-### [⬇ Download Tarjuman-1.0.14-android.apk](https://raw.githubusercontent.com/ROBIN-SENPAI/tarjuman-releases/main/Tarjuman-1.0.14-android.apk)
+### [⬇ Download Tarjuman-1.0.15-android.apk](https://raw.githubusercontent.com/ROBIN-SENPAI/tarjuman-releases/main/Tarjuman-1.0.15-android.apk)
 
-SHA-256: `2729d4a6ec0d217687db2903e8333be1a9abc682c756fac89c4f51723b6e1633`
+SHA-256: `68ded869ca25d468709d17e3bb7c6f3b077ce22e61c22bd2ba956a282901cb71`
 
 ### What’s new
 
