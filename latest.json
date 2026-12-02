@@ -1,18 +1,18 @@
 {
-  "version": "1.0.15",
-  "versionCode": 115,
+  "version": "1.0.16",
+  "versionCode": 116,
   "date": "2026-12-02",
-  "apk": "https://raw.githubusercontent.com/ROBIN-SENPAI/tarjuman-releases/main/Tarjuman-1.0.15-android.apk",
-  "apkName": "Tarjuman-1.0.15-android.apk",
-  "sha256": "68ded869ca25d468709d17e3bb7c6f3b077ce22e61c22bd2ba956a282901cb71",
+  "apk": "https://raw.githubusercontent.com/ROBIN-SENPAI/tarjuman-releases/main/Tarjuman-1.0.16-android.apk",
+  "apkName": "Tarjuman-1.0.16-android.apk",
+  "sha256": "f846e49baec5db92c2ab2ea7824e43821a643166b304d49292a5c9109803f558",
   "sizeMB": 32.4,
   "minAndroid": "7.0",
   "notes": {
     "ar": [
-      "كوبون التفعيل: أدخل كوبوناً لإضافة دقائق إلى حسابك (من صفحة حسابك أو عند انتهاء الدقائق)"
+      "تحسينات للإنترنت الضعيف: إعادة المحاولة إذا ضاع طلب الاتصال، ورمز واحد للجلستين، ورسالة واضحة عند بطء الاتصال"
     ],
     "en": [
-      "Activation coupon: enter a coupon to add minutes to your account (from your account page or when your minutes run out)"
+      "Weak-connection improvements: the connection request is retried if it gets lost, one token for both sessions, and a clear message when the connection is slow"
     ]
   }
 }
