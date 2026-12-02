@@ -1,22 +1,18 @@
 {
-  "version": "1.0.12",
-  "versionCode": 112,
-  "date": "2026-11-14",
-  "apk": "https://raw.githubusercontent.com/ROBIN-SENPAI/tarjuman-releases/main/Tarjuman-1.0.12-android.apk",
-  "apkName": "Tarjuman-1.0.12-android.apk",
-  "sha256": "5c2848909d5ebb2b2ca078018458aab1811d2bbdb79c24f59ae1f33c9db43d44",
+  "version": "1.0.13",
+  "versionCode": 113,
+  "date": "2026-12-02",
+  "apk": "https://raw.githubusercontent.com/ROBIN-SENPAI/tarjuman-releases/main/Tarjuman-1.0.13-android.apk",
+  "apkName": "Tarjuman-1.0.13-android.apk",
+  "sha256": "b2f6606a9f5efaea921952820c18a3dee02fb691f507a7d1dff6806994a8e61b",
   "sizeMB": 32.4,
   "minAndroid": "7.0",
   "notes": {
     "ar": [
-      "خطوة تسجيل الدخول في بداية التطبيق بدل خطوة المفتاح",
-      "تنبيه حين تقارب دقائقك التجريبية الانتهاء",
-      "رسائل أوضح عند عدم تسجيل الدخول"
+      "نموذج ترجمة جديد من Google (Gemini 4): تبدأ الترجمة أبكر بنحو ثانية ونصف، وأدق في المعنى والضمائر"
     ],
     "en": [
-      "A sign-in step when you first open the app, instead of the key step",
-      "A heads-up when your trial minutes are nearly used up",
-      "Clearer messages when you are not signed in"
+      "New Google translation model (Gemini 4): translation starts about 1.5 seconds earlier and is more accurate with meaning and pronouns"
     ]
   }
 }
